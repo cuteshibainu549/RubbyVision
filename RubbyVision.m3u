@@ -131,7 +131,7 @@ https://nextgenz.my.id/event/pidio/play.mpd?id=777&type=dash
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 https://nextgenz.my.id/event/pidio/play.mpd?id=6165&type=dash
 
-#EXTINF:-1 tvg-id="TVRI.id@SD" tvg-name="TVRI" group-title="National TV" ch-number="17" tvg-logo="https://images.indihometv.com/images/channels/image_ch_tvri.png",TVRI HD
+#EXTINF:-1 tvg-id="TVRI.id@SD" tvg-name="TVRI" group-title="National TV" ch-number="17" tvg-logo="https://images.indihometv.com/images/channels/image_ch_tvri.png",TVRI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-origin=https://www.visionplus.id
@@ -227,7 +227,7 @@ https://dsgtq5sngxkde.cloudfront.net/tvmu/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://op-group1-densxvisionhd-1.dens.tv/h/h233/index.m3u8
 
-#EXTINF:-1 tvg-id="GarudaTV.id@SD" tvg-name="Garuda TV" group-title="National TV" ch-number="29" tvg-logo="https://thumbor.prod.vidiocdn.com/qtIYvE-mjwMPwd-VUxilo2gFiAI=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/18162/b4bea2.png",Garuda TV HD
+#EXTINF:-1 tvg-id="GarudaTV.id@SD" tvg-name="Garuda TV" group-title="National TV" ch-number="29" tvg-logo="https://thumbor.prod.vidiocdn.com/qtIYvE-mjwMPwd-VUxilo2gFiAI=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/18162/b4bea2.png",Garuda TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
 #EXTVLCOPT:http-referer=https://www.cubmu.com/
 #EXTVLCOPT:http-origin=https://www.cubmu.com
