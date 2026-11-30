@@ -173,7 +173,7 @@ https://dsgtq5sngxkde.cloudfront.net/daaitv/index.m3u8
 #EXTVLCOPT:http-origin=https://www.dens.tv
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://op-group1-densxvisionhd-1.dens.tv/h/h314/stream.m3u8
+https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8
 
 #EXTINF:-1 tvg-id="NusantaraTV.id@SD" tvg-name="Nusantara TV" group-title="National TV" ch-number="21" tvg-logo="https://images.indihometv.com/images/channels/image_ch_nusantaratv.png",Nusantara TV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
