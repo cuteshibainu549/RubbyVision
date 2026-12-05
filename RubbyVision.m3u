@@ -256,8 +256,8 @@ https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
 #KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-https://tvratu.my.id/vid/index.mpd?id=9714&type=dash
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=9714
 
 #EXTINF:-1 tvg-id="TVRIWorld.id@SD" tvg-name="TVRI World" group-title="News" ch-number="31" tvg-logo="https://images.indihometv.com/images/channels/imageCir_180x180-CL-TVRI-World_2025_11_03_11_11_10.jpg",TVRI World HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
@@ -280,8 +280,8 @@ https://op-flashcon-digdayasd-1.dens.tv/h/h216/stream.m3u8
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
 #KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-https://tvratu.my.id/vid/index.mpd?id=6898&type=dash
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=6898
 
 #EXTINF:-1 tvg-id="JTV.id@SD" tvg-name="JTV" group-title="National TV" ch-number="34" tvg-logo="https://images.indihometv.com/images/channels/image_ch_jtv.png",JTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
@@ -330,16 +330,16 @@ https://d84q7nw4qf3j3.cloudfront.net/out/v1/703a71abac3844748b1e68166242d4f3/ind
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
 #KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-https://tvratu.my.id/vid/index.mpd?id=7464&type=dash
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=7464
 
 #EXTINF:-1 tvg-id="DaystarTV.us@SD" tvg-name="DayStar" group-title="Religion" ch-number="40" tvg-logo="https://thumbor.prod.vidiocdn.com/a_R11gFNIXuNsUiqJ6Tsj-45lqE=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/18622/d20ab7.png",Daystar TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
 #KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-https://tvratu.my.id/vid/index.mpd?id=18622&type=dash
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=18622
 
 #EXTINF:-1 tvg-id="CNA.sg@SD" tvg-name="Channel News Asia" group-title="News" ch-number="41" tvg-logo="https://images.indihometv.com/images/channels/image_ch_chinesenewsasia.png",CNA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
