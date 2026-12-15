@@ -49,7 +49,7 @@ https://dsgtq5sngxkde.cloudfront.net/inews/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8
 
-#EXTINF:-1 tvg-id="TransTV.id@SD" tvg-name="TransTV" group-title="National TV" ch-number="6" tvg-logo="https://images.indihometv.com/images/channels/image_ch_transtv.png",Trans TV HD
+#EXTINF:-1 tvg-id="TransTV.id@SD" tvg-name="TransTV" group-title="National TV" ch-number="6" tvg-logo="https://images.indihometv.com/images/channels/image_ch_transtv.png",Trans TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-origin=https://www.visionplus.id
@@ -59,7 +59,7 @@ https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://vision.dopaminetv.my.id/license?id=006
 https://d2fju9wjtramfs.cloudfront.net/live/str0/transtv/dash/transtv.mpd
 
-#EXTINF:-1 tvg-id="Trans7.id@SD" tvg-name="Trans7" group-title="National TV" ch-number="7" tvg-logo="https://images.indihometv.com/images/channels/image_ch_trans7.png",Trans 7 HD
+#EXTINF:-1 tvg-id="Trans7.id@SD" tvg-name="Trans7" group-title="National TV" ch-number="7" tvg-logo="https://images.indihometv.com/images/channels/image_ch_trans7.png",Trans 7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-origin=https://www.visionplus.id
