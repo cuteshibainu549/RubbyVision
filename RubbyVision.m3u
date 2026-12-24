@@ -661,7 +661,7 @@ https://op-group1-densxvisionhd-1.dens.tv/s/s23/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://op-group1-densxvisionhd-1.dens.tv/h/h07/index.m3u8
 
-#EXTINF:-1 tvg-id="KidsTV.id@SD" tvg-name="Kids TV" group-title="Kids" ch-number="81" tvg-logo="https://www.visionplus.id/images/repository/868/576868-SQUARE-l.jpg",CBeebies
+#EXTINF:-1 tvg-id="KidsTV.id@SD" tvg-name="Kids TV" group-title="Kids" ch-number="81" tvg-logo="https://www.visionplus.id/images/repository/868/576868-SQUARE-l.jpg",Kids TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-origin=https://www.visionplus.id
