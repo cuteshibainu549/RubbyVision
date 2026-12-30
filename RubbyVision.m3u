@@ -343,7 +343,7 @@ https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_6r3crrac
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_voqn75wc
 https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_voqn75wc
 
-#EXTINF:-1 tvg-id="MTATV.id@SD" tvg-name="MTA TV" group-title="Religion" ch-number="40" tvg-logo="https://images.indihometv.com/images/channels/image_ch_mtatv.png",MTA TV HD
+#EXTINF:-1 tvg-id="MTATV.id@SD" tvg-name="MTA TV" group-title="Religion" ch-number="40" tvg-logo="https://images.indihometv.com/images/channels/image_ch_mta.png",MTA TV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; 220333QAG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://maxstream.tv/
 #EXTVLCOPT:http-origin=https://maxstream.tv
